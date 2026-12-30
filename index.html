@@ -515,17 +515,12 @@ img{max-width:100%;display:block}
   ];
 
   const categoryLabels = {
-    kulfi:'Kulfi',
-    rabdi:'Rabdi',
-    mastani:'Puneri Mastani',
-    badam_falooda:'Badam Shake Falooda',
-    rabdi_falooda:'Rabdi Falooda',
-    solapuri_falooda:'Solapuri Falooda',
-    icecream:'Ice Cream',
-    lassi:'Lassi',
-    basundi:'Basundi',
-    shake_coco:'Shake & Coco',
-    packs:'Family Packs'
+thali:'Thali',
+    nonveg_starter:'Non-Veg Starters',
+    veg_starter:'Veg Starters',
+    breads_rice:'Breads & Rice',
+    by_kg:'By Kg (1 Kg)',
+    drinks:'Drinks',
   };
 
   /* ============ STATE ============ */
@@ -647,7 +642,7 @@ img{max-width:100%;display:block}
               <button data-action="decrease" data-id="${id}" aria-label="Decrease">−</button>
               <span>${qty}</span>
               <button data-action="increase" data-id="${id}" aria-label="Increase">+</button>
-            </div>
+            </div> 
           </div>`;
       }).join('');
     }
