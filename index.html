@@ -1044,7 +1044,14 @@ img{max-width:100%;display:block}
 
     const url = 'https://wa.me/' + WHATSAPP_NUMBER + '?text=' + encodeURIComponent(msg);
     window.open(url, '_blank');
-    showToast('Opening WhatsApp...', 'fa-whatsapp');
+
+    // Clear cart & localStorage after placing order on WhatsApp
+    cart = {};
+    try { localStorage.removeItem('ekantFarmHouseCart'); } catch(e){}
+    updateCartUI();
+    closeCartPanel();
+
+    showToast('Opening WhatsApp... Cart cleared!', 'fa-whatsapp');
   });
 
   /* ============ HERO BUTTONS ============ */
